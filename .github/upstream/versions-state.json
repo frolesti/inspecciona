@@ -18,11 +18,11 @@
     },
     "Softcatala/diccionari-angles-catala": {
       "kind": "commit",
-      "versionId": "2e3ea9f7f8239406d5cea8e6e5b8096e484ab8b9",
-      "name": "Actualització de dades",
+      "versionId": "1fd6ef25a8d974c3d2e9f1178de091492618bda3",
+      "name": "typos",
       "ref": "main",
-      "htmlUrl": "https://github.com/Softcatala/diccionari-angles-catala/commit/2e3ea9f7f8239406d5cea8e6e5b8096e484ab8b9",
-      "publishedAt": "2026-07-18T09:01:16Z"
+      "htmlUrl": "https://github.com/Softcatala/diccionari-angles-catala/commit/1fd6ef25a8d974c3d2e9f1178de091492618bda3",
+      "publishedAt": "2026-12-09T21:38:45Z"
     }
   }
 }
